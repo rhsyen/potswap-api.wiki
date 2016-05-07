@@ -1,1 +1,1 @@
-Welcome to the potswap-api wiki!
+Welcome to the potswap-api wiki! Look around for API documentation :)
