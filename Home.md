@@ -1,1 +1,0 @@
-Welcome to the potswap-api wiki! Look around for API documentation :)
