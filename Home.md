@@ -19,3 +19,7 @@ Retrieve all items listed by a user
 Create a new item for a user
 ### PUT /api/items/{itemid}
 Update details for a specific item that the user owns
+
+##  Other ideas
+/api/swaps may contain messages
+/api/messages
